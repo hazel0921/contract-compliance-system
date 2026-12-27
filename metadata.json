@@ -1,0 +1,6 @@
+{
+  "name": "契审通 · 金融合同合规审查系统",
+  "description": "基于OCR版面解析、知识图谱推理与混合RAG检索的金融合同合规审查系统，支持扫描件识别、实体关系图谱可视化、法规依据溯源与修订建议生成。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
